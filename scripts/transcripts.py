@@ -11,6 +11,9 @@ Formats:
   .vtt .srt  subtitles: WebVTT voice tags (<v Name>text) or "Name: text" in the cue (Zoom, Teams, Google Meet)
   .docx      Teams and Google Meet transcript documents
   .json      MeetGeek (meta + sentences), or a list of {speaker, text}
+  Sales Coach  its transcript.md per call (https://rmmarketingmcc.github.io/sales-coach/): point transcripts_dir at
+             ~/CallRecordings; title and date come from the file's own heading and "- When:" line, and only the lines
+             under "## Transcript" are read (the summary above is the coach's words, not the call's)
 The date comes from the file name ("2026-10-26 Content call.txt") or else the file's own time; the title is the file
 name without the date. [sources] meetgeek_dir is read the same way, for older setups.
 
@@ -109,6 +112,16 @@ def _lines_from_text(text: str) -> list[tuple[str, str, str]]:
     return [tuple(x) for x in out]
 
 
+def _sales_coach(text: str) -> tuple[str, dict] | None:
+    """A Sales Coach transcript.md: ("lines under ## Transcript", {title, date}), or None for any other file."""
+    head, sep, body = text.partition("\n## Transcript")
+    if not sep or not head.lstrip().startswith("# "):
+        return None
+    title = head.lstrip()[2:].split("\n", 1)[0].strip()
+    when = re.search(r"^- When:\s*(20\d{2}-\d{2}-\d{2})", head, flags=re.M)
+    return body.split("\n", 1)[-1], {"title": title, "date": when.group(1) if when else None}
+
+
 def _vtt(text: str) -> list[tuple[str, str, str]]:
     out = []
     when = ""
@@ -176,7 +189,11 @@ def parse(path: pathlib.Path) -> dict | None:
         elif ext in (".vtt", ".srt"):
             rows = _vtt(path.read_text(encoding="utf-8", errors="replace"))
         else:
-            rows = _lines_from_text(path.read_text(encoding="utf-8", errors="replace"))
+            text = path.read_text(encoding="utf-8", errors="replace")
+            coach = _sales_coach(text) if ext == ".md" else None
+            if coach:
+                text, meta = coach
+            rows = _lines_from_text(text)
     except (OSError, ValueError, KeyError, zipfile.BadZipFile):
         return None
     rows = [r for r in rows if r[2].strip()]
@@ -335,12 +352,19 @@ def selftest() -> None:
     if _json([{"speaker": "Freja", "text": "Hej."}])[0] != [("", "Freja", "Hej.")]:
         bad += 1
         print("FAIL list json")
+    sc = _sales_coach("# Content call med Jonas\n\n- When: 2026-10-26 10:00-10:30 DK\n\n## Summary\nMødet: kort.\n\n"
+                      "## Transcript\n\n[00:00:13] Freja: Vi starter.\n[00:00:20] Jonas: Godt.")
+    if not sc or sc[1] != {"title": "Content call med Jonas", "date": "2026-10-26"} or \
+            _lines_from_text(sc[0]) != [("00:00:13", "Freja", "Vi starter."), ("00:00:20", "Jonas", "Godt.")] or \
+            _sales_coach("# Noter\nFreja: hej") is not None:
+        bad += 1
+        print("FAIL sales coach md:", sc)
     if language("og det er jeg ikke så sikker på at vi kan " * 3) != "da" or language("the thing is that we have it " * 4) != "en":
         bad += 1
         print("FAIL language")
     if bad:
         sys.exit(f"selftest: {bad} failed")
-    print("selftest ok: 12 cases")
+    print("selftest ok: 13 cases")
 
 
 if __name__ == "__main__":

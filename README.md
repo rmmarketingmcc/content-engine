@@ -6,6 +6,7 @@ from every correction. Photos, graphics and captioned videos are made and placed
 out on a plan, and LinkedIn's numbers and DMs flow back into the next batch.
 
 It is the system we run for our own LinkedIn, with all our data taken out. Made by RM Marketing, MIT license.
+A visual guide in Danish: https://rmmarketingmcc.github.io/content-engine/
 
 **It runs on your own machine, and the setup is yours.** Everything runs on your own Mac with your own Google,
 Claude, ElevenLabs and LinkedIn accounts; nothing goes through us. The code comes as is: no setup help, support or
@@ -181,6 +182,9 @@ mkdir -p data/logs && cp -R templates/kb data/kb   # then replace the examples i
 The engine reads call transcripts from one folder, `[sources] transcripts_dir`. Any note taker works, as long as its
 transcript ends up there as a file:
 
+- **Sales Coach** ([page](https://rmmarketingmcc.github.io/sales-coach/)), our bot-free call recorder: set
+  `transcripts_dir = "~/CallRecordings"`. Each call's `transcript.md` is read with its own title and date, and only
+  the lines under "## Transcript".
 - **Export by hand:** MeetGeek, Fireflies, Otter, Fathom, tl;dv, Zoom, Teams and Google Meet all export a transcript
   (.txt, .vtt, .srt, .docx or .json). Save it as `2026-10-26 Content call.txt`: the date in front, the title after.
 - **Automatic:** let the note taker save to a synced folder (Google Drive for desktop, Dropbox), or add a Zapier or

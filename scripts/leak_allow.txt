@@ -23,3 +23,8 @@ noreply@anthropic.com
 LICENSE:deal
 LICENSE:fitness
 LICENSE:rm marketing
+docs/index.html:rm marketing
+docs/index.html:rm-marketing
+docs/index.html:rmmarketingmcc
+README.md:rmmarketingmcc
+scripts/transcripts.py:rmmarketingmcc
