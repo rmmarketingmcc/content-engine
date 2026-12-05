@@ -6,7 +6,7 @@ from every correction. Photos, graphics and captioned videos are made and placed
 out on a plan, and LinkedIn's numbers and DMs flow back into the next batch.
 
 It is the system we run for our own LinkedIn, with all our data taken out. Made by RM Marketing, MIT license.
-A visual guide in Danish: https://rmmarketingmcc.github.io/content-engine/
+A visual guide in Danish and English: https://rmmarketingmcc.github.io/content-engine/ (English: https://rmmarketingmcc.github.io/content-engine/en/)
 
 **It runs on your own machine, and the setup is yours.** Everything runs on your own Mac with your own Google,
 Claude, ElevenLabs and LinkedIn accounts; nothing goes through us. The code comes as is: no setup help, support or

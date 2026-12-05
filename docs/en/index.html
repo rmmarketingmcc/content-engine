@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Engine</title>
+<meta name="description" content="An AI that interviews you once a week and writes your LinkedIn posts in your own words. Free, open source, on your own Mac.">
+<meta property="og:title" content="Content Engine">
+<meta property="og:description" content="An AI that interviews you once a week and writes your LinkedIn posts in your own words.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23192230'/%3E%3Crect x='14' y='16' width='36' height='5' rx='2.5' fill='%2384CE18'/%3E%3Crect x='14' y='29' width='28' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='14' y='42' width='20' height='5' rx='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="da" href="https://rmmarketingmcc.github.io/content-engine/">
+<link rel="alternate" hreflang="en" href="https://rmmarketingmcc.github.io/content-engine/en/">
+<link rel="alternate" hreflang="x-default" href="https://rmmarketingmcc.github.io/content-engine/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap">
+
+  <nav class="langs" aria-label="Sprog / Language"><a href="../" lang="da" hreflang="da" data-lang="da">DA</a><a href="./" lang="en" hreflang="en" aria-current="page" data-lang="en">EN</a></nav>
+
+  <header class="hero">
+    <div>
+      <svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#192230"/><rect x="14" y="16" width="36" height="5" rx="2.5" fill="#84CE18"/><rect x="14" y="29" width="28" height="5" rx="2.5" fill="#fff"/><rect x="14" y="42" width="20" height="5" rx="2.5" fill="#fff"/></svg>
+      <h1>Content Engine</h1>
+      <p class="tag">An AI that interviews you once a week and writes your LinkedIn posts in your own words.</p>
+      <p class="meta">Free and open source. Runs on your own Mac. The posts are written in Danish, with an optional English copy for review.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/rmmarketingmcc/content-engine"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>See the code on GitHub</a>
+        <a class="btn ghost" href="#setup">How to get started</a>
+      </div>
+    </div>
+    <div class="card doc" aria-label="What a post looks like in the Google Doc">
+      <div class="bar"><span class="di"></span><b>LinkedIn posts</b> · Google Docs</div>
+      <div class="tabs"><span>Week 46</span><span>Week 47</span><span class="on">Week 48</span><span>Video scripts</span></div>
+      <div class="page">
+        <h4>Post 3 · story <span aria-label="approved">✅</span></h4>
+        <p>The client called on Friday at 4 pm. He wanted to stop everything.<br>We had been running for six weeks and had two leads.<br>I asked him for one thing: to call those two.</p>
+        <div class="thumbs"><div class="gfx"><em>2 → 11</em>leads a month</div><div class="photo" aria-label="A photo of you from your own photo library"></div></div>
+        <div class="check">Check: "six weeks" is not in any source. Is that right?</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="week">
+    <h2>How a week goes</h2>
+    <p class="lead">You spend half an hour being interviewed and five minutes approving. The rest runs by itself.</p>
+    <div class="week">
+      <div class="card day"><span class="n">1</span><span class="when">Sunday</span><h3>The week's stories</h3><p>It reads the week's mail and picks at most two stories it wants to ask about.</p></div>
+      <div class="card day"><span class="n">2</span><span class="when">Once a week</span><h3>An interview</h3><p>You call a voice AI for 20 to 30 minutes. It digs for the moment, the number and the point.</p></div>
+      <div class="card day"><span class="n">3</span><span class="when">Within an hour</span><h3>7 posts</h3><p>In a new tab in your Google Doc, with graphics, a photo of you and a line with what you need to check.</p></div>
+      <div class="card day"><span class="n">4</span><span class="when">When it suits you</span><h3>You approve</h3><p>A ✅, an edit in the doc, a reply to the mail or a Loom. It learns from every edit.</p></div>
+      <div class="card day"><span class="n">5</span><span class="when">If you want</span><h3>Video</h3><p>Record from the card and drop the file in a folder. Ten minutes later it is cut and captioned.</p></div>
+      <div class="card day"><span class="n">6</span><span class="when">Weekdays</span><h3>A plan</h3><p>Approved posts get a date in a sheet. You post them yourself, or let the bot do it.</p></div>
+      <div class="card day"><span class="n">7</span><span class="when">Every day</span><h3>The numbers</h3><p>Views, reactions and messages per post feed into next week's posts.</p></div>
+    </div>
+  </section>
+
+  <section id="words">
+    <div class="two">
+      <div>
+        <h2>It sounds like you, not like an AI</h2>
+        <p class="lead">Every post goes through five steps before you see it.</p>
+        <ol class="points">
+          <li><span class="n">1</span><div><h3>Written from what you have said</h3><p>The interview, your rules, your latest approved posts and your feedback.</p></div></li>
+          <li><span class="n">2</span><div><h3>Fixed rules in code</h3><p>No long dashes, no bullet lists, proper æøå, kroner and not dollars, no story told twice.</p></div></li>
+          <li><span class="n">3</span><div><h3>Five openings to choose from</h3><p>The strongest one is used. The others stay in the doc in case you prefer one of them.</p></div></li>
+          <li><span class="n">4</span><div><h3>Read the way a Dane reads</h3><p>An extra read finds words no Dane would write and swaps them out.</p></div></li>
+          <li><span class="n">5</span><div><h3>Only your own words and numbers</h3><p>Every word is checked against what you have said and written yourself. A number without a source ends up on the check line.</p></div></li>
+        </ol>
+      </div>
+      <div class="card words">
+        <span class="lbl">Step 5, an example</span>
+        <div>We decided to <del>implement</del> <ins>roll out</ins> a new setup, and it brought in <del>significantly</del> <ins>way</ins> more leads.</div>
+        <div class="why">You have never said "implement" or "significantly". You say "roll out" and "way" all the time.</div>
+        <span class="lbl">Where your words come from</span>
+        <div class="src"><span>Your recorded meetings</span><span>Your own mail</span><span>Wispr Flow dictations</span><span>The interviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approve">
+    <h2>Approve the way it suits you</h2>
+    <p class="lead">Write the way you would write to a colleague. It makes the edits and saves the rule for next time.</p>
+    <div class="approve">
+      <div class="card mail"><span class="from">Your reply to the week's mail</span><span class="body">"1 and 2 are good, 3 shorter, drop 4"</span></div>
+      <div class="arrow"><svg viewBox="0 0 60 20" fill="none" stroke="#55637E" stroke-width="2"><path d="M2 10h52M46 3l8 7-8 7"/></svg>within an hour</div>
+      <div class="card edits">
+        <div><b>Posts 1 and 2</b> ✅</div>
+        <div><b>Post 3</b></div>
+        <div class="ln old">We had been running for six weeks, and leads had been slow.</div>
+        <div class="ln new">Six weeks. Two leads.</div>
+        <div><b>Post 4</b> dropped</div>
+        <div class="rule"><b>New rule:</b> keep story posts short, you shortened 3 of the last 4.</div>
+      </div>
+    </div>
+    <div class="ways"><span>✅ in the heading</span><span>Edit the doc yourself</span><span>Reply to the mail</span><span>Send a Loom</span><span>Say it in the next interview</span></div>
+  </section>
+
+  <section id="video">
+    <h2>Video without sitting and editing</h2>
+    <p class="lead">For video posts you get a card with what to say. Record on your phone and drop the file in a Drive folder.</p>
+    <div class="vid">
+      <div class="clip before" aria-label="The raw recording"><span class="len">6:12</span><span class="face"></span><div class="raw"><i style="height:60%"></i><i class="uh" style="height:30%"></i><i style="height:80%"></i><i style="height:15%"></i><i style="height:70%"></i><i class="uh" style="height:35%"></i><i style="height:90%"></i><i style="height:20%"></i><i style="height:65%"></i><i class="uh" style="height:30%"></i><i style="height:75%"></i><i style="height:10%"></i></div></div>
+      <div class="arrow"><svg viewBox="0 0 60 20" fill="none" stroke="#55637E" stroke-width="2"><path d="M2 10h52M46 3l8 7-8 7"/></svg>10 minutes</div>
+      <div class="clip" aria-label="The finished video, with Danish captions"><span class="len">1:48</span><span class="face"></span><span class="cap" lang="da">Han ville stoppe det hele. <mark>Seks uger.</mark></span></div>
+    </div>
+    <p class="lead" style="margin-top:18px">Cut down to what you say, the "um"s are gone, the sound is cleaned up, and Danish captions are burned in. The finished video sits under its post.</p>
+  </section>
+
+  <section id="sources">
+    <h2>Runs on your own transcripts</h2>
+    <p class="lead">Content Engine reads your calls from one folder. It plugs straight into <a href="https://rmmarketingmcc.github.io/sales-coach/">Sales Coach</a>, our meeting recorder without a bot, but any note taker works.</p>
+    <div class="hub">
+      <div class="col">
+        <div class="srcn hi"><span class="dot" style="background:#84CE18;color:#192230">SC</span><div><b>Sales Coach</b><span>Point it at ~/CallRecordings and it is connected</span></div></div>
+        <div class="srcn"><span class="dot" style="background:#55637E">N</span><div><b>MeetGeek, Fireflies, Otter, Fathom</b><span>Or Zoom, Teams and Meet: a file in the folder</span></div></div>
+        <div class="srcn"><span class="dot" style="background:#EA4335">M</span><div><b>Mail from your note taker</b><span>Give them a Gmail label and it saves them</span></div></div>
+        <div class="srcn"><span class="dot" style="background:#232F44">W</span><div><b>Wispr Flow</b><span>Your dictations are the best source of your words</span></div></div>
+      </div>
+      <div class="center" aria-label="Content Engine"><svg viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="6" rx="3" fill="#84CE18"/><rect x="10" y="29" width="34" height="6" rx="3" fill="#fff"/><rect x="10" y="44" width="24" height="6" rx="3" fill="#fff"/></svg></div>
+      <div class="col">
+        <div class="srcn"><span class="dot" style="background:#4285F4">D</span><div><b>Google Doc</b><span>A tab of posts every week</span></div></div>
+        <div class="srcn"><span class="dot" style="background:#0F9D58">S</span><div><b>The plan in Google Sheets</b><span>Which post goes out when</span></div></div>
+        <div class="srcn"><span class="dot" style="background:#0A66C2">in</span><div><b>LinkedIn</b><span>Posts out, numbers and messages back</span></div></div>
+      </div>
+    </div>
+    <p class="note">Only the calls you pick yourself, by date and title, become posts. A client meeting never becomes a post by accident; the rest is only used to learn how you talk.</p>
+  </section>
+
+  <section id="compare">
+    <h2>An alternative to Taplio and Supergrow</h2>
+    <p class="lead">Pick them if you want a web app that works in a minute. Pick this one if you want posts from your own stories, in your own words, on your own machine.</p>
+    <div class="card tablewrap">
+      <table>
+        <thead><tr><th></th><th>Content Engine</th><th>Taplio, Supergrow, AuthoredUp</th></tr></thead>
+        <tbody>
+          <tr><td>Where the posts come from</td><td class="us">A weekly interview about what actually happened to you</td><td>Your prompts, templates and viral posts</td></tr>
+          <tr><td>Your voice</td><td class="us">Every word checked against what you have said. Your edits become rules</td><td>The tool's AI style, tuned with settings</td></tr>
+          <tr><td>Images and video</td><td class="us">Photos from your own library, graphics, and your recordings cut with captions</td><td>Mostly text</td></tr>
+          <tr><td>Price</td><td class="us">Free. You pay your own usage at Claude and ElevenLabs</td><td>A monthly subscription</td></tr>
+          <tr><td>Where it runs</td><td class="us">Your own Mac. Nothing goes through us</td><td>Their servers</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="setup">
+    <h2>How to get started</h2>
+    <p class="lead">Count on an afternoon the first time. You need to create a few keys at Google, Claude, ElevenLabs and LinkedIn. The full guide is in the <a href="https://github.com/rmmarketingmcc/content-engine#setup">README on GitHub</a>.</p>
+    <div class="need">
+      <div class="card"><h3>A Mac</h3><p>macOS with Python 3.12, ffmpeg and yt-dlp. Writing and approving also run elsewhere.</p></div>
+      <div class="card"><h3>Claude</h3><p>Claude Code logged in on your subscription, or an API key.</p></div>
+      <div class="card"><h3>ElevenLabs</h3><p>An account with Agents for the interview. Weekly calls need enough minutes.</p></div>
+      <div class="card"><h3>Google</h3><p>A Cloud project with Docs, Drive, Sheets and Gmail turned on. It never sends mail.</p></div>
+      <div class="card"><h3>LinkedIn</h3><p>A developer app, if it should post and fetch numbers. Otherwise you post yourself.</p></div>
+      <div class="card"><h3>Optional</h3><p>Sales Coach or another note taker, Wispr Flow and your Photos library.</p></div>
+    </div>
+    <div class="steps">
+      <div class="card step">
+        <div><h3>Get the code</h3><p>Make a copy on your Mac and install what it needs.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre>git clone https://github.com/rmmarketingmcc/content-engine.git
+cd content-engine
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m playwright install chromium
+brew install ffmpeg yt-dlp</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Tell it who you are</h3><p>Fill in <code>config.toml</code>: your name, your business, words you use and never use. Swap the examples in <code>data/kb</code> for your own.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre>cp config.example.toml config.toml
+mkdir -p data/logs && cp -R templates/kb data/kb
+open -e config.toml</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Connect Google and Claude</h3><p>Save Google's key file as <code>tokens/google_client_secret.json</code> and log in. Make a Google Doc for the posts and a Drive folder with "Video inbox" and "Finished videos", and put their IDs in <code>[google]</code>. Claude Code just needs to be logged in.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre>.venv/bin/python scripts/google_api.py login</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Make your interviewer</h3><p>Save your ElevenLabs key in <code>tokens/elevenlabs_api_key.txt</code>. Pick a voice, and you get your personal link to call.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre>.venv/bin/python scripts/content_engine_interviewer.py voices
+.venv/bin/python scripts/content_engine_interviewer.py create --voice &lt;id&gt;
+.venv/bin/python scripts/content_engine_interviewer.py refresh
+.venv/bin/python scripts/content_engine_interviewer.py link</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Point it at your calls</h3><p>With Sales Coach: the folder with your recordings and your name as it appears in them. With another note taker: the folder it saves to.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre><span class="c"># in config.toml under [sources]</span>
+transcripts_dir = "~/CallRecordings"
+speaker = "Your first name"
+
+.venv/bin/python scripts/transcripts.py list</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Make your first week</h3><p>Write a few stories in <code>data/kb/story_seeds.md</code>, or call the interview first. Then it writes the first posts into your Doc.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre>.venv/bin/python scripts/content_engine_draft.py --selftest
+.venv/bin/python scripts/content_engine_draft.py \
+  --seeds data/kb/story_seeds.md --tab "Week 1"</pre></div>
+      </div>
+      <div class="card step">
+        <div><h3>Let it run by itself</h3><p>Fill in the three placeholders in the files in <code>launchd/</code> and load them. The hourly job keeps the rest going: new posts after an interview, your edits, video and numbers.</p></div>
+        <div class="cmd"><button type="button">Copy</button><pre><span class="c"># replace __REPO__, __HOME__ and __USER__ in each file first</span>
+for f in launchd/*.plist; do
+  cp "$f" ~/Library/LaunchAgents/local.$(basename "$f")
+  launchctl load ~/Library/LaunchAgents/local.$(basename "$f")
+done</pre></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="good-to-know">
+    <h2>Good to know</h2>
+    <div class="know">
+      <div class="card"><h3>Automatic posting is off</h3><p>LinkedIn's rules forbid automated posting through their API, and they can shut an app down without warning. It starts in test mode, where it only writes down what it would have posted. Read the rules before you turn it on, or post yourself from the plan.</p></div>
+      <div class="card"><h3>Yours stays yours</h3><p>Everything runs on your Mac with your own accounts. Your words, images, numbers and keys live in folders that never go into git.</p></div>
+      <div class="card"><h3>No support</h3><p>This is the system we run on our own LinkedIn, with all our data taken out. The code comes as it is. Fork it and make it your own.</p></div>
+      <div class="card"><h3>Expect some troubleshooting</h3><p>The tests pass, but this copy has not run a full week against brand new accounts. Expect to fix a few details in the setup the first time.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="made">Made by <a href="https://rm-marketing.dk" aria-label="RM Marketing"><img src="../img/rm-logo.png" alt="RM Marketing"></a></div>
+    <p class="lead" style="margin:12px 0 0">Built for our own LinkedIn at RM Marketing. Open source under the MIT license: use it, change it and make it your own.</p>
+    <div class="links">
+      <a href="https://github.com/rmmarketingmcc/content-engine">Source code on GitHub</a>
+      <a href="https://rmmarketingmcc.github.io/sales-coach/">Sales Coach</a>
+      <a href="#setup">Get started</a>
+    </div>
+  </footer>
+</main>
+<script>
+  document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => { try { localStorage.setItem("ce-lang", a.dataset.lang); } catch (e) {} }));
+  document.querySelectorAll(".cmd button").forEach(b => b.addEventListener("click", async () => {
+    const text = b.nextElementSibling.innerText;
+    try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; }
+    catch (e) { b.textContent = "Select and copy"; }
+    setTimeout(() => { b.textContent = "Copy"; }, 1800);
+  }));
+</script>
+</body>
+</html>

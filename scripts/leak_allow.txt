@@ -26,5 +26,8 @@ LICENSE:rm marketing
 docs/index.html:rm marketing
 docs/index.html:rm-marketing
 docs/index.html:rmmarketingmcc
+docs/en/index.html:rm marketing
+docs/en/index.html:rm-marketing
+docs/en/index.html:rmmarketingmcc
 README.md:rmmarketingmcc
 scripts/transcripts.py:rmmarketingmcc
